@@ -1,0 +1,22 @@
+VILLAGER HANDEL (Fabric, Minecraft 26.4)
+Hinweis: noch nie kompiliert oder getestet.
+
+BAUEN (Windows)
+1. Java 25 (JDK) installieren, z.B. von adoptium.net
+2. ZIP komplett entpacken
+3. build.bat doppelklicken (erster Lauf dauert, laedt Minecraft herunter)
+4. Die .jar aus build\libs zusammen mit Fabric API in den mods-Ordner legen
+(Mac/Linux: sh gradlew build)
+Bei Fehlern: build-log.txt an Claude schicken.
+
+BENUTZEN
+- Villager oeffnen, Trade anklicken, M drueckt die Markierung an/aus (gruen)
+- /handel            oeffnet die Uebersicht
+    Klick auf Trade  verkauft an alle erreichbaren Villager mit diesem Trade
+    ...              oeffnet einen Villager mit ausgewaehltem Trade (selbst handeln)
+    Alles traden     alle markierten Trades
+    Zahl "3/40"      3 von 40 markierten Villagern sind in Reichweite
+- N                  Auto-Trade an/aus, z.B. beim Vorbeilaufen oder im Minecart
+Tasten aenderbar unter Optionen > Steuerung.
+
+Vorher die Serverregeln pruefen: Automatisches Handeln ist oft verboten.
